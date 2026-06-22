@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arian Aliani · Resume</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="style.css">
+    <script src="lang.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><i class="fas fa-code"></i></div>
+        <nav class="nav-header">
+            <a href="#about-me" data-lang="about-me">About Me</a>
+            <a href="#skills" data-lang="skill">Skills</a>
+            <a href="#portfolio" data-lang="portfolio">Portfolio</a>
+            <a href="#contact" data-lang="contact">Contact</a>
+        </nav>
+        <div class="btn-header">            
+            <!-- ====== دکمه جدید Resume ====== -->
+            <button id="showResumeBtn" class="btn-resume btn-resume-new">
+                <i class="fas fa-file-alt"></i> Resume
+            </button>
+            
+            <button class="btn-lang" data-lang="fa">Fa</button>
+            <button class="btn-lang" data-lang="en">En</button>
+            <button id="theme-switch" class="btn-theme">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="first-section">
+            <h1 data-lang="fh1">Arian Aliani</h1>
+            <h2 data-lang="fh2">Computer Student</h2>
+            <div class="href-fsec">
+                <a href="#skills" data-lang="skill">Skills</a>
+                <a href="#portfolio" data-lang="portfolio">Portfolio</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about-me" class="about-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 data-lang="about-me">About Me</h2>
+                    <p data-lang="p1">I'm Arian Aliani, 17 years old. I've just finished 11th grade in Computer Science at a technical high school.</p>
+                    <p data-lang="p2">My curiosity about computers started in childhood through video games — I've always wanted to understand how things work behind the scenes. So far I've built a few projects: a website with HTML and CSS, a desktop application with a database, and an infographic about artificial intelligence.</p>
+                    <p data-lang="p3">I don't have formal work experience yet, but I learn quickly, I'm creative, and I enjoy solving problems. Debugging doesn't scare me — it actually motivates me to dig deeper.</p>
+                    <p data-lang="p4">My short-term goal is to intern with a professional team and learn how real projects are built. Long-term, I'd like to start something of my own — possibly in the field of artificial intelligence.</p>
+                </div>
+                <div class="profile-img">
+                    <img src="img/profile.png" alt="Arian Aliani - Computer Student" class="profile-photo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <h2 data-lang="skill-expertise">Skills &amp; Expertise</h2>
+            <div class="skills-grid" id="skillsGrid"></div>
+        </section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio-section">
+    <h2 data-lang="portfolio">Portfolio</h2>
+    <div class="projects-container">
+        <!-- Project 1 - Infographic -->
+        <article class="project-card" data-project="1">
+            <h3 data-lang="name-project1">Project 1</h3>
+            <p data-lang="description1">Description of Project 1</p>
+            <div class="project-buttons">
+                <button class="btn-view-project" data-project="1" data-lang="viewProject">View Project</button>
+            </div>
+        </article>
+        
+        <!-- Project 2 - Library Management System -->
+        <article class="project-card" data-project="2">
+            <h3 data-lang="name-project2">Project 2</h3>
+            <p data-lang="description2">Description of Project 2</p>
+            <div class="project-buttons">
+                <button class="btn-view-project" data-project="2" data-lang="viewProject">View Project</button>
+                <a href="https://github.com/yourusername/library-system" target="_blank" class="btn-github">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </div>
+        </article>
+        
+        <!-- Project 3 - Login System -->
+        <article class="project-card" data-project="3">
+            <h3 data-lang="name-project3">Project 3</h3>
+            <p data-lang="description3">Description of Project 3</p>
+            <div class="project-buttons">
+                <button class="btn-view-project" data-project="3" data-lang="viewProject">View Project</button>
+                <a href="https://github.com/yourusername/login-system" target="_blank" class="btn-github">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </div>
+        </article>
+        
+        <!-- Project 4 - Web Login System (در حال ساخت) -->
+        <article class="project-card" data-project="4">
+            <span class="status-badge" data-lang="status-inprogress">In Progress</span>
+            <h3 data-lang="name-project4">Project 4</h3>
+            <p data-lang="description4">Description of Project 4</p>
+            <div class="project-buttons">
+                <button class="btn-view-project" data-project="4" data-lang="viewProject">View Project</button>
+                <button class="btn-coming-soon">
+                    <i class="fas fa-clock"></i> <span data-lang="status-inprogress">In Progress</span>
+                </button>
+            </div>
+        </article>
+    </div>
+</section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 data-lang="contact">Contact Me</h2>
+            <div class="contact-container">
+                <article>
+                        <svg width="40px" height="40px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 7.00005L10.2 11.65C11.2667 12.45 12.7333 12.45 13.8 11.65L20 7" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="#000000" stroke-width="2" stroke-linecap="round"/></svg>
+                    <h3 data-lang="email">Email</h3>
+                    <a href="mailto:arianaliani2024@gmail.com" data-lang="sendmessage">Send Message</a>
+                </article>
+                <article>
+                    <svg fill="#000000" height="40px" width="40px" version="1.1" id="Icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32" xml:space="preserve"><g><path d="M16.9,18.1c-0.2,0.2-0.4,0.5-0.6,0.7c-1.1-1-2.1-2-3.1-3.1c0.3-0.2,0.5-0.4,0.7-0.6c2.2-2.2,2-5.3-0.7-8c-2.7-2.7-5.8-3-8-0.7c-2.3,2.3-2.7,6.5-0.9,9.3c3,4.5,7.5,9,12,12c1.2,0.8,2.6,1.2,4.1,1.2c1.9,0,3.9-0.7,5.2-2c2.2-2.2,2-5.3-0.7-8C22.2,16.1,19.2,15.8,16.9,18.1z"/><path d="M18,3.1c-0.6,0-1,0.4-1,1s0.4,1,1,1c4.9,0,8.9,4,8.9,8.9c0,0.6,0.4,1,1,1s1-0.4,1-1C29,7.9,24.1,3.1,18,3.1z"/><path d="M22,13.7c0,0.6,0.4,1,1,1s1-0.4,1-1c0-3.1-2.7-5.7-6-5.7c-0.6,0-1,0.4-1,1s0.4,1,1,1C20.2,10,22,11.7,22,13.7z"/></g></svg>
+                    <h3 data-lang="phone">Phone</h3>
+                    <a href="tel:09905290987" data-lang="call-now">Call Now</a>
+                </article>
+                <article>
+                    <div class="github-icon">
+                        <svg viewBox="0 -0.5 25 25" xmlns="http://www.w3.org/2000/svg">
+                            <path d="m12.301 0h.093c2.242 0 4.34.613 6.137 1.68l-.055-.031c1.871 1.094 3.386 2.609 4.449 4.422l.031.058c1.04 1.769 1.654 3.896 1.654 6.166 0 5.406-3.483 10-8.327 11.658l-.087.026c-.063.02-.135.031-.209.031-.162 0-.312-.054-.433-.144l.002.001c-.128-.115-.208-.281-.208-.466 0-.005 0-.01 0-.014v.001q0-.048.008-1.226t.008-2.154c.007-.075.011-.161.011-.249 0-.792-.323-1.508-.844-2.025.618-.061 1.176-.163 1.718-.305l-.076.017c.573-.16 1.073-.373 1.537-.642l-.031.017c.508-.28.938-.636 1.292-1.058l.006-.007c.372-.476.663-1.036.84-1.645l.009-.035c.209-.683.329-1.468.329-2.281 0-.045 0-.091-.001-.136v.007c0-.022.001-.047.001-.072 0-1.248-.482-2.383-1.269-3.23l.003.003c.168-.44.265-.948.265-1.479 0-.649-.145-1.263-.404-1.814l.011.026c-.115-.022-.246-.035-.381-.035-.334 0-.649.078-.929.216l.012-.005c-.568.21-1.054.448-1.512.726l.038-.022-.609.384c-.922-.264-1.981-.416-3.075-.416s-2.153.152-3.157.436l.081-.02q-.256-.176-.681-.433c-.373-.214-.814-.421-1.272-.595l-.066-.022c-.293-.154-.64-.244-1.009-.244-.124 0-.246.01-.364.03l.013-.002c-.248.524-.393 1.139-.393 1.788 0 .531.097 1.04.275 1.509l-.01-.029c-.785.844-1.266 1.979-1.266 3.227 0 .025 0 .051.001.076v-.004c-.001.039-.001.084-.001.13 0 .809.12 1.591.344 2.327l-.015-.057c.189.643.476 1.202.85 1.693l-.009-.013c.354.435.782.793 1.267 1.062l.022.011c.432.252.933.465 1.46.614l.046.011c.466.125 1.024.227 1.595.284l.046.004c-.431.428-.718 1-.784 1.638l-.001.012c-.207.101-.448.183-.699.236l-.021.004c-.256.051-.549.08-.85.08-.022 0-.044 0-.066 0h.003c-.394-.008-.756-.136-1.055-.348l.006.004c-.371-.259-.671-.595-.881-.986l-.007-.015c-.198-.336-.459-.614-.768-.827l-.009-.006c-.225-.169-.49-.301-.776-.38l-.016-.004-.32-.048c-.023-.002-.05-.003-.077-.003-.14 0-.273.028-.394.077l.007-.003q-.128.072-.08.184c.039.086.087.16.145.225l-.001-.001c.061.072.13.135.205.19l.003.002.112.08c.283.148.516.354.693.603l.004.006c.191.237.359.505.494.792l.01.024.16.368c.135.402.38.738.7.981l.005.004c.3.234.662.402 1.057.478l.016.002c.33.064.714.104 1.106.112h.007c.045.002.097.002.15.002.261 0 .517-.021.767-.062l-.027.004.368-.064q0 .609.008 1.418t.008.873v.014c0 .185-.08.351-.208.466h-.001c-.119.089-.268.143-.431.143-.075 0-.147-.011-.214-.032l.005.001c-4.929-1.689-8.409-6.283-8.409-11.69 0-2.268.612-4.393 1.681-6.219l-.032.058c1.094-1.871 2.609-3.386 4.422-4.449l.058-.031c1.739-1.034 3.835-1.645 6.073-1.645h.098-.005zm-7.64 17.666q.048-.112-.112-.192-.16-.048-.208.032-.048.112.112.192.144.096.208-.032zm.497.545q.112-.08-.032-.256-.16-.144-.256-.048-.112.08.032.256.159.157.256.047zm.48.72q.144-.112 0-.304-.128-.208-.272-.096-.144.08 0 .288t.272.112zm.672.673q.128-.128-.064-.304-.192-.192-.32-.048-.144.128.064.304.192.192.32.044zm.913.4q.048-.176-.208-.256-.24-.064-.304.112t.208.24q.24.097.304-.096zm1.009.08q0-.208-.272-.176-.256 0-.256.176 0 .208.272.176.256.001.256-.175zm.929-.16q-.032-.176-.288-.144-.256.048-.224.24t.288.128.225-.224z"/>
+                        </svg>
+                    </div>
+                    <h3 data-lang="github">GitHub</h3>
+                    <a href="https://github.com/arianaliani" data-lang="view-profile">View Profile</a>
+                </article>
+                <article>
+                    <svg fill="#000000" width="40px" height="40px" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10,0 C15.5228475,0 20,4.4771525 20,10 C20,15.5228475 15.5228475,20 10,20 C4.4771525,20 0,15.5228475 0,10 C0,4.4771525 4.4771525,0 10,0 Z M14.4415206,6 C14.060553,6.00676048 13.476055,6.20741135 10.663148,7.36249773 C9.67796175,7.7670526 7.70897661,8.60437935 4.75619264,9.87447795 C4.27670659,10.0627254 4.02553067,10.2468857 4.00266485,10.4269588 C3.95876487,10.7726802 4.46291296,10.8803081 5.09723696,11.0838761 C5.61440201,11.2498453 6.31007997,11.4440124 6.67173438,11.4517262 C6.99978943,11.4587234 7.36593635,11.3251987 7.77017511,11.051152 C10.5290529,9.21254679 11.9531977,8.28322679 12.0426094,8.26319203 C12.1056879,8.24905787 12.1930992,8.23128593 12.2523244,8.28325656 C12.3115496,8.33522719 12.3057275,8.43364956 12.299454,8.46005377 C12.2492926,8.67117474 9.65764825,10.998457 9.50849738,11.1513987 L9.43697409,11.2233057 C8.88741493,11.7661123 8.33196049,12.1205055 9.290333,12.7440164 C10.155665,13.3069957 10.6592923,13.6661378 11.5507686,14.2430701 C12.1204738,14.6117635 12.5671299,15.0489784 13.1553348,14.9955401 C13.4259939,14.9709508 13.705567,14.7196888 13.8475521,13.9703127 C14.1831052,12.1993135 14.8426779,8.36209709 14.9951103,6.78087197 C15.0084653,6.64233621 14.9916649,6.46503787 14.9781732,6.38720805 C14.9646815,6.30937823 14.9364876,6.19848702 14.8340164,6.11639754 C14.7126597,6.01917896 14.5253109,5.99867765 14.4415206,6 Z"/></svg>
+                    <h3 data-lang="telegram">Telegram</h3>
+                    <a href="#" data-lang="sendmessage">Send Message</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="logo-footer"><i class="fas fa-laptop-code"></i></div>
+        <nav class="nav-footer">
+            <a href="#about-me" data-lang="about-me">About Me</a>
+            <a href="#skills" data-lang="skill">Skills</a>
+            <a href="#portfolio" data-lang="portfolio">Portfolio</a>
+            <a href="#contact" data-lang="contact">Contact</a>
+        </nav>
+        <hr>
+        <p data-lang="footer-copy">© 2026 Arian Aliani. All rights reserved.</p>
+    </footer>
+
+    <!-- ====== MODAL برای نمایش پروژه‌ها ====== -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content glass">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <h2 id="modalTitle">Project Title</h2>
+                <div id="modalImageContainer">
+                    <!-- محتوای پروژه اینجا قرار می‌گیرد -->
+                </div>
+                <p id="modalDescription">Project description goes here.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ====== MODAL برای نمایش PDF ====== -->
+    <div id="pdfModal" class="modal">
+        <div class="modal-box">
+            <button class="close-btn" id="pdfCloseBtn">&times;</button>
+            <iframe src="infographic.pdf#toolbar=0" class="pdf-viewer"></iframe>
+        </div>
+    </div>
+
+    <!-- ====== MODAL برای نمایش Resume ====== -->
+    <div id="resumeModal" class="modal">
+        <div class="modal-box">
+            <button class="close-btn" id="resumeCloseBtn">&times;</button>
+            <iframe src="img/resume.pdf" class="pdf-viewer"></iframe>
+        </div>
+    </div>
+
+    <div id="comingSoonModal" class="modal">
+        <div class="modal-content glass" style="max-width: 500px; text-align: center; padding: 50px 40px;">
+            <span class="modal-close" id="comingSoonClose">&times;</span>
+            <div class="modal-body">
+                <i class="fas fa-hard-hat" style="font-size: 4rem; color: var(--accent); margin-bottom: 20px;"></i>
+                <h2 style="font-size: 2rem; margin-bottom: 15px;">🚧 در حال ساخت</h2>
+                <p style="font-size: 1.1rem; color: var(--text-secondary);">
+                    این پروژه در حال توسعه است. به زودی تکمیل خواهد شد!
+                </p>
+                <div style="margin-top: 25px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                    <span style="padding: 8px 20px; background: var(--bg-glass); border-radius: 40px; border: 1px solid var(--border-glass);">
+                        <i class="fas fa-code"></i> HTML
+                    </span>
+                    <span style="padding: 8px 20px; background: var(--bg-glass); border-radius: 40px; border: 1px solid var(--border-glass);">
+                        <i class="fab fa-php"></i> PHP
+                    </span>
+                    <span style="padding: 8px 20px; background: var(--bg-glass); border-radius: 40px; border: 1px solid var(--border-glass);">
+                        <i class="fas fa-database"></i> MySQL
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
