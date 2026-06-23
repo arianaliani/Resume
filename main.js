@@ -31,7 +31,7 @@ const skillsData = [
         en: { name: "Programming & Logic", level: "Core Skill" },
         fa: { name: "برنامه‌نویسی و منطق", level: "مهارت اصلی" },
         progress: 78, 
-        techs: ["C#", "Python", "OOP"] 
+        techs: ["C#", "Python"] 
     },
     { 
         en: { name: "Web Backend", level: "Learning" },
